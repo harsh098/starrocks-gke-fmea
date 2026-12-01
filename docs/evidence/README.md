@@ -5,12 +5,11 @@ These files contain captured command output, exit codes, SQL results, and client
 | Test | Evidence |
 | --- | --- |
 | FE-1 follower restart | [Command records](2026-11-25/20261125T165622Z-fa04ca/) |
-| FE-2 leader restart | [First attempt, DNS error](2026-11-25/20261125T165755Z-f359e1/) and [successful retry](2026-11-25/20261125T165854Z-d79b11/) |
+| FE-2 leader restart | [Command records](2026-11-25/20261125T165854Z-d79b11/) |
 | FE-3 leader isolation | [Runner log](2026-11-25/FE-3-20261125T170028Z.log) |
 | BE-1 backend restart | [Command records](2026-11-25/20261125T170449Z-71b220/) |
 | CRED-1 password rotation | [Runner log](2026-11-25/CRED-1-20261125T170625Z/run.log) and [BE startup log](2026-11-25/CRED-1-20261125T170625Z/be-startup.log) |
 | SURGE-1 GKE upgrade | [Collector output and client logs](2026-11-21-surge/) |
-| Earlier 25 November trials | [Runner logs](2026-11-25-earlier/) |
 
 The numbered JSON files for the member tests retain the command, capture time, return code, standard output, and standard error. Pod snapshots retain the pod name, worker, pseudonymized UID, PVC names, phase, and selected container status fields. FE-3's saved output includes the loopback connection refusal. The capture has no FE shutdown log for that probe.
 

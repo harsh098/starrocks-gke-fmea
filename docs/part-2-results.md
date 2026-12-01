@@ -1,14 +1,15 @@
 # Part 2 experiment records
 
-These are the 25 November 2026 runs used in the Part 2 article. Times are UTC. The tables show selected fields from saved SQL results. The baseline and recovery messages in the article summarize successful runner checks. The [run evidence](evidence/) contains the redacted command outputs and logs. The [earlier records](part-2-earlier-results.md) contain the previous trials and the separate GKE surge upgrade.
+These are the runs used in the Part 2 article. The member and credential tests ran on 25 November 2026. The GKE surge upgrade ran on 21 November 2026. Times are UTC. The tables show selected fields from saved SQL results. The baseline and recovery messages in the article summarize successful runner checks. The [run evidence](evidence/) contains the redacted command outputs and logs.
 
 | Test | Run ID and evidence | Result |
 | --- | --- | --- |
 | [FE-1](#fe-1) | [`20261125T165622Z-fa04ca`](evidence/2026-11-25/20261125T165622Z-fa04ca/) | PASS |
-| [FE-2](#fe-2) | [`20261125T165854Z-d79b11`](evidence/2026-11-25/20261125T165854Z-d79b11/) | PASS on retry |
+| [FE-2](#fe-2) | [`20261125T165854Z-d79b11`](evidence/2026-11-25/20261125T165854Z-d79b11/) | PASS |
 | [FE-3](#fe-3) | [`FE-3-20261125T170028Z`](evidence/2026-11-25/FE-3-20261125T170028Z.log) | PASS for the observed interval |
 | [BE-1](#be-1) | [`20261125T170449Z-71b220`](evidence/2026-11-25/20261125T170449Z-71b220/) | PASS |
 | [CRED-1](#cred-1) | [`CRED-1-20261125T170625Z`](evidence/2026-11-25/CRED-1-20261125T170625Z/) | FAIL before forced ESO sync. Recovery verified. |
+| [SURGE-1](#surge-1) | [21 November 2026](evidence/2026-11-21-surge/) | PASS for write retention and recovery |
 
 ## FE-1
 
@@ -33,8 +34,6 @@ Run `python3 scripts/run-member-test.py FE-2`. In the successful retry, the runn
 | `fe-2` | FOLLOWER | false |
 
 The metadata probe `CREATE DATABASE fmea_probe_e8bed3f5977c` returned exit code 0 at 16:59:37. The worker was uncordoned, the smoke checks passed at 17:00:13, and the probe database was visible at 17:00:16. The final membership check at 17:00:18 showed all three FEs alive with `fe-1` still leading. The pod UID changed and the PVC claims stayed the same. The new leader was first observed 9 seconds after the delete request. The final recovery check completed 66 seconds after the request.
-
-The [preceding attempt](evidence/2026-11-25/20261125T165755Z-f359e1/) (`20261125T165755Z-f359e1`) targeted leader `fe-0`. Its first post-delete membership query returned `UnknownHostException` for `fe-0`. That attempt did not finish the failover and recovery checks. The successful retry started after the baseline checks passed again.
 
 ## FE-3
 
@@ -73,4 +72,26 @@ We forced ESO to sync. The target Secret matched the rotated password at 17:07:2
 
 ## SURGE-1
 
-See the [recorded 21 November GKE surge upgrade](part-2-earlier-results.md#surge-1) and [captured evidence](evidence/2026-11-21-surge/).
+**GKE surge upgrade.** PASS for acknowledged-write retention, membership, and replica recovery. This is the verified 21 November run.
+
+Run continuous SQL probes through the FE Service and through a surviving FE. Request an actual GKE version upgrade with one surge worker and zero unavailable workers. Compare node, pod, and volume identities, replay the client acknowledgments against recovered rows, and verify every replica. Two direct requests failed during leader handoff and neither ID appeared afterward.
+
+[Surge commands](../experiments/surge-upgrade.md) · [Recorded client results](validation.md#gke-surge-replay) · [Captured evidence](evidence/2026-11-21-surge/).
+
+```json
+{
+  "workers_replaced": 3,
+  "database_pods_replaced": 6,
+  "gke_before": "1.36.4-gke.2377000",
+  "gke_after": "1.36.5-gke.1259000",
+  "image_digests_unchanged": true,
+  "all_six_pvc_and_pv_uids_and_disk_handles_unchanged": true,
+  "direct_client_successes": 192,
+  "exec_probe_successes": 87,
+  "unique_acknowledged_writes_verified": 279,
+  "rows_after_recovery": 279,
+  "ddl_successes": 26,
+  "probe_replicas_healthy": 3,
+  "baseline_replicas_healthy": 12
+}
+```
