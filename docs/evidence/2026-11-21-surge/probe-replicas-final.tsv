@@ -1,0 +1,4 @@
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+12688	12689	10001	280	-1	280	280	0	2	false	false	NORMAL	OK
+12688	12690	10003	280	-1	280	280	0	5	false	false	NORMAL	OK
+12688	12691	10002	280	-1	280	280	0	5	false	false	NORMAL	OK

@@ -1,14 +1,14 @@
 # Part 2 experiment records
 
-These are the 25 November 2026 runs used in the Part 2 article. Times are UTC. The tables show selected fields from saved SQL results. The baseline and recovery messages in the article summarize successful runner checks. The [earlier records](part-2-earlier-results.md) contain the previous trials and the separate GKE surge upgrade. This page excludes credentials and private logs.
+These are the 25 November 2026 runs used in the Part 2 article. Times are UTC. The tables show selected fields from saved SQL results. The baseline and recovery messages in the article summarize successful runner checks. The [run evidence](evidence/) contains the redacted command outputs and logs. The [earlier records](part-2-earlier-results.md) contain the previous trials and the separate GKE surge upgrade.
 
-| Test | Run ID | Result |
+| Test | Run ID and evidence | Result |
 | --- | --- | --- |
-| [FE-1](#fe-1) | `20261125T165622Z-fa04ca` | PASS |
-| [FE-2](#fe-2) | `20261125T165854Z-d79b11` | PASS on retry |
-| [FE-3](#fe-3) | `FE-3-20261125T170028Z` | PASS for the observed interval |
-| [BE-1](#be-1) | `20261125T170449Z-71b220` | PASS |
-| [CRED-1](#cred-1) | `CRED-1-20261125T170625Z` | FAIL before forced ESO sync. Recovery verified. |
+| [FE-1](#fe-1) | [`20261125T165622Z-fa04ca`](evidence/2026-11-25/20261125T165622Z-fa04ca/) | PASS |
+| [FE-2](#fe-2) | [`20261125T165854Z-d79b11`](evidence/2026-11-25/20261125T165854Z-d79b11/) | PASS on retry |
+| [FE-3](#fe-3) | [`FE-3-20261125T170028Z`](evidence/2026-11-25/FE-3-20261125T170028Z.log) | PASS for the observed interval |
+| [BE-1](#be-1) | [`20261125T170449Z-71b220`](evidence/2026-11-25/20261125T170449Z-71b220/) | PASS |
+| [CRED-1](#cred-1) | [`CRED-1-20261125T170625Z`](evidence/2026-11-25/CRED-1-20261125T170625Z/) | FAIL before forced ESO sync. Recovery verified. |
 
 ## FE-1
 
@@ -34,7 +34,7 @@ Run `python3 scripts/run-member-test.py FE-2`. In the successful retry, the runn
 
 The metadata probe `CREATE DATABASE fmea_probe_e8bed3f5977c` returned exit code 0 at 16:59:37. The worker was uncordoned, the smoke checks passed at 17:00:13, and the probe database was visible at 17:00:16. The final membership check at 17:00:18 showed all three FEs alive with `fe-1` still leading. The pod UID changed and the PVC claims stayed the same. The new leader was first observed 9 seconds after the delete request. The final recovery check completed 66 seconds after the request.
 
-The preceding attempt (`20261125T165755Z-f359e1`) targeted leader `fe-0`. Its first post-delete membership query returned `UnknownHostException` for `fe-0`. That attempt did not finish the failover and recovery checks. The successful retry started after the baseline checks passed again.
+The [preceding attempt](evidence/2026-11-25/20261125T165755Z-f359e1/) (`20261125T165755Z-f359e1`) targeted leader `fe-0`. Its first post-delete membership query returned `UnknownHostException` for `fe-0`. That attempt did not finish the failover and recovery checks. The successful retry started after the baseline checks passed again.
 
 ## FE-3
 
@@ -73,4 +73,4 @@ We forced ESO to sync. The target Secret matched the rotated password at 17:07:2
 
 ## SURGE-1
 
-See the [recorded 21 November GKE surge upgrade](part-2-earlier-results.md#surge-1).
+See the [recorded 21 November GKE surge upgrade](part-2-earlier-results.md#surge-1) and [captured evidence](evidence/2026-11-21-surge/).

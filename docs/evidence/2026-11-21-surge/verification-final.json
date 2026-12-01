@@ -1,0 +1,35 @@
+{
+  "workers_replaced": 3,
+  "database_pods_replaced": 6,
+  "gke_before": "1.36.4-gke.2377000",
+  "gke_after": "1.36.5-gke.1259000",
+  "starrocks": "3.5.21",
+  "operator": "1.11.4",
+  "image_digests_unchanged": true,
+  "all_six_pvc_and_pv_uids_and_disk_handles_unchanged": true,
+  "fe_persisted_names_unchanged": true,
+  "je_uuid_and_numeric_mapping_unchanged": true,
+  "direct_client_successes": 192,
+  "exec_probe_successes": 87,
+  "unique_acknowledged_writes_verified": 279,
+  "rows_after_recovery": 279,
+  "nonzero_client_results": {
+    "1795283738282464303": {
+      "code": "1",
+      "present_after_recovery": false
+    },
+    "1795283743324316475": {
+      "code": "1",
+      "present_after_recovery": false
+    }
+  },
+  "ddl_successes": 26,
+  "ddl_nonzero_codes": [
+    1,
+    1,
+    1
+  ],
+  "probe_replicas_healthy": 3,
+  "baseline_replicas_healthy": 12,
+  "original_je_identity_failure_reproduced": false
+}

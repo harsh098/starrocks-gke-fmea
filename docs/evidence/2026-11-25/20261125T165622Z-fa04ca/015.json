@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "SHOW DATABASES LIKE 'fmea_probe_6a3f34a8a769';"
+  ],
+  "time": "2026-11-25T16:57:42Z",
+  "returncode": 0,
+  "stdout": "Database\nfmea_probe_6a3f34a8a769\n",
+  "stderr": ""
+}

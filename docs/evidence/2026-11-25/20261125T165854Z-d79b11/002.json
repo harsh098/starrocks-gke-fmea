@@ -1,0 +1,9 @@
+{
+  "command": [
+    "./scripts/smoke-test.sh"
+  ],
+  "time": "2026-11-25T16:59:07Z",
+  "returncode": 0,
+  "stdout": "PASS: three workers in three zones\nPASS: three ready FEs and three ready BEs, spread across workers\nPASS: three alive FE members and three alive BE members\nTable\tCreate Table\nevents\tCREATE TABLE `events` (\\n  `event_id` bigint(20) NOT NULL COMMENT \"\",\\n  `event_time` datetime NOT NULL COMMENT \"\",\\n  `payload` varchar(128) NULL COMMENT \"\"\\n) ENGINE=OLAP \\nDUPLICATE KEY(`event_id`, `event_time`)\\nDISTRIBUTED BY HASH(`event_id`) BUCKETS 4 \\nPROPERTIES (\\n\"compression\" = \"LZ4\",\\n\"fast_schema_evolution\" = \"true\",\\n\"replicated_storage\" = \"true\",\\n\"replication_num\" = \"3\"\\n);\nTabletId\tReplicaId\tBackendId\tVersion\tLastFailedVersion\tLastSuccessVersion\tCommittedVersion\tSchemaHash\tVersionNum\tIsBad\tIsSetBadForce\tState\tStatus\n10310\t10311\t10002\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10310\t10312\t10003\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10310\t10313\t10001\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10314\t10315\t10002\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10314\t10316\t10003\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10314\t10317\t10001\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10318\t10319\t10002\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10318\t10320\t10003\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10318\t10321\t10001\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10322\t10323\t10002\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10322\t10324\t10003\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10322\t10325\t10001\t2\t-1\t2\t2\t0\t2\tfalse\tfalse\tNORMAL\tOK\nPASS: all four tablets have three healthy replicas on distinct BEs\nPASS: baseline rows can be read from the three-replica test table\n",
+  "stderr": ""
+}

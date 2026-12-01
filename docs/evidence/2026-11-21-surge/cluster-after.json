@@ -1,0 +1,187 @@
+{
+  "workers": [
+    {
+      "name": "worker-433927fa12a2",
+      "zone": "us-west4-c",
+      "kubelet_version": "v1.36.5-gke.1259000"
+    },
+    {
+      "name": "worker-2c76a8244fd6",
+      "zone": "us-west4-a",
+      "kubelet_version": "v1.36.5-gke.1259000"
+    },
+    {
+      "name": "worker-0bf792136d48",
+      "zone": "us-west4-b",
+      "kubelet_version": "v1.36.5-gke.1259000"
+    }
+  ],
+  "pods": [
+    {
+      "name": "starrocks-fmea-be-0",
+      "uid": "pod-735382a4e76c",
+      "worker": "worker-0bf792136d48",
+      "pvc_claims": [
+        "be-data-starrocks-fmea-be-0"
+      ],
+      "phase": "Running",
+      "containers": [
+        {
+          "name": "be",
+          "imageID": "docker.io/starrocks/be-ubuntu@sha256:6ed9e75bfb7fd6b48947b8b75f5811a49abe3b793595e4cd4239a6dba7fcbe9f",
+          "ready": true,
+          "restartCount": 0
+        }
+      ]
+    },
+    {
+      "name": "starrocks-fmea-be-1",
+      "uid": "pod-fb6e64b69823",
+      "worker": "worker-433927fa12a2",
+      "pvc_claims": [
+        "be-data-starrocks-fmea-be-1"
+      ],
+      "phase": "Running",
+      "containers": [
+        {
+          "name": "be",
+          "imageID": "docker.io/starrocks/be-ubuntu@sha256:6ed9e75bfb7fd6b48947b8b75f5811a49abe3b793595e4cd4239a6dba7fcbe9f",
+          "ready": true,
+          "restartCount": 0
+        }
+      ]
+    },
+    {
+      "name": "starrocks-fmea-be-2",
+      "uid": "pod-7412a238b104",
+      "worker": "worker-2c76a8244fd6",
+      "pvc_claims": [
+        "be-data-starrocks-fmea-be-2"
+      ],
+      "phase": "Running",
+      "containers": [
+        {
+          "name": "be",
+          "imageID": "docker.io/starrocks/be-ubuntu@sha256:6ed9e75bfb7fd6b48947b8b75f5811a49abe3b793595e4cd4239a6dba7fcbe9f",
+          "ready": true,
+          "restartCount": 0
+        }
+      ]
+    },
+    {
+      "name": "starrocks-fmea-fe-0",
+      "uid": "pod-3faf375c13cc",
+      "worker": "worker-0bf792136d48",
+      "pvc_claims": [
+        "fe-meta-starrocks-fmea-fe-0"
+      ],
+      "phase": "Running",
+      "containers": [
+        {
+          "name": "fe",
+          "imageID": "docker.io/starrocks/fe-ubuntu@sha256:cbc2460aa325c69c143c6497c3ae27822328aec3c74fb17525bb387a719d9fc6",
+          "ready": true,
+          "restartCount": 0
+        }
+      ]
+    },
+    {
+      "name": "starrocks-fmea-fe-1",
+      "uid": "pod-3df513921071",
+      "worker": "worker-2c76a8244fd6",
+      "pvc_claims": [
+        "fe-meta-starrocks-fmea-fe-1"
+      ],
+      "phase": "Running",
+      "containers": [
+        {
+          "name": "fe",
+          "imageID": "docker.io/starrocks/fe-ubuntu@sha256:cbc2460aa325c69c143c6497c3ae27822328aec3c74fb17525bb387a719d9fc6",
+          "ready": true,
+          "restartCount": 0
+        }
+      ]
+    },
+    {
+      "name": "starrocks-fmea-fe-2",
+      "uid": "pod-0cfb2a45d057",
+      "worker": "worker-433927fa12a2",
+      "pvc_claims": [
+        "fe-meta-starrocks-fmea-fe-2"
+      ],
+      "phase": "Running",
+      "containers": [
+        {
+          "name": "fe",
+          "imageID": "docker.io/starrocks/fe-ubuntu@sha256:cbc2460aa325c69c143c6497c3ae27822328aec3c74fb17525bb387a719d9fc6",
+          "ready": true,
+          "restartCount": 0
+        }
+      ]
+    }
+  ],
+  "pvc": [
+    {
+      "name": "be-data-starrocks-fmea-be-0",
+      "uid": "pvc-14021d58f0cf",
+      "pv": "pv-20dd7375356b"
+    },
+    {
+      "name": "be-data-starrocks-fmea-be-1",
+      "uid": "pvc-d5477780b2fa",
+      "pv": "pv-07622cce9b2c"
+    },
+    {
+      "name": "be-data-starrocks-fmea-be-2",
+      "uid": "pvc-ed39023d4a33",
+      "pv": "pv-d8b6c5ee3ec8"
+    },
+    {
+      "name": "fe-meta-starrocks-fmea-fe-0",
+      "uid": "pvc-281c1490197f",
+      "pv": "pv-72f0631b5beb"
+    },
+    {
+      "name": "fe-meta-starrocks-fmea-fe-1",
+      "uid": "pvc-1aa09aae8630",
+      "pv": "pv-bb9324736c95"
+    },
+    {
+      "name": "fe-meta-starrocks-fmea-fe-2",
+      "uid": "pvc-a5329d085d3f",
+      "pv": "pv-5d1b912c0df9"
+    }
+  ],
+  "pv": [
+    {
+      "name": "pv-d8b6c5ee3ec8",
+      "uid": "pv-uid-8dc5cde74530",
+      "disk": "disk-077a5be8d2e3"
+    },
+    {
+      "name": "pv-07622cce9b2c",
+      "uid": "pv-uid-73ff2d01b59d",
+      "disk": "disk-e5fad1a53403"
+    },
+    {
+      "name": "pv-20dd7375356b",
+      "uid": "pv-uid-948ee06248b1",
+      "disk": "disk-da4f546c16ed"
+    },
+    {
+      "name": "pv-5d1b912c0df9",
+      "uid": "pv-uid-c17db5daef5f",
+      "disk": "disk-f067b1589359"
+    },
+    {
+      "name": "pv-bb9324736c95",
+      "uid": "pv-uid-938d22a9393b",
+      "disk": "disk-fa55c3837660"
+    },
+    {
+      "name": "pv-72f0631b5beb",
+      "uid": "pv-uid-2d4835d731ff",
+      "disk": "disk-cd5817ccb57d"
+    }
+  ]
+}

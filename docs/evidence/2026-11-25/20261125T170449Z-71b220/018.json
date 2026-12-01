@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "SELECT * FROM fmea.events WHERE event_id=1795626331984572720;"
+  ],
+  "time": "2026-11-25T17:06:07Z",
+  "returncode": 0,
+  "stdout": "event_id\tevent_time\tpayload\n1795626331984572720\t2026-11-25 17:05:35\tbe-outage\n",
+  "stderr": ""
+}

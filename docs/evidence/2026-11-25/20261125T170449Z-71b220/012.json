@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "INSERT INTO fmea.events VALUES (1795626331984572720, NOW(), 'be-outage');"
+  ],
+  "time": "2026-11-25T17:05:35Z",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

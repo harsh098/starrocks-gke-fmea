@@ -1,0 +1,17 @@
+{
+  "command": [
+    "kubectl",
+    "-n",
+    "starrocks",
+    "delete",
+    "pod",
+    "starrocks-fmea-be-0",
+    "--grace-period=0",
+    "--force",
+    "--wait=false"
+  ],
+  "time": "2026-11-25T17:05:07Z",
+  "returncode": 0,
+  "stdout": "pod \"starrocks-fmea-be-0\" force deleted from starrocks namespace\n",
+  "stderr": "Warning: Immediate deletion does not wait for confirmation that the running resource has been terminated. The resource may continue to run on the cluster indefinitely.\n"
+}

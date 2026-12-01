@@ -1,0 +1,16 @@
+{
+  "command": [
+    "kubectl",
+    "-n",
+    "starrocks",
+    "get",
+    "pod",
+    "starrocks-fmea-be-0",
+    "-o",
+    "json"
+  ],
+  "time": "2026-11-25T17:05:04Z",
+  "returncode": 0,
+  "stdout": "{\n  \"name\": \"starrocks-fmea-be-0\",\n  \"uid\": \"pod-b63e82d19ade\",\n  \"worker\": \"worker-a1e55050a9a0\",\n  \"pvc_claims\": [\n    \"be-data-starrocks-fmea-be-0\"\n  ],\n  \"phase\": \"Running\",\n  \"containers\": [\n    {\n      \"name\": \"be\",\n      \"imageID\": \"docker.io/starrocks/be-ubuntu@sha256:6ed9e75bfb7fd6b48947b8b75f5811a49abe3b793595e4cd4239a6dba7fcbe9f\",\n      \"ready\": true,\n      \"restartCount\": 0\n    }\n  ]\n}\n",
+  "stderr": ""
+}

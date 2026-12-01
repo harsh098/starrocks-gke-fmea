@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "SHOW FRONTENDS;"
+  ],
+  "time": "2026-11-25T16:59:14Z",
+  "returncode": 0,
+  "stdout": "Id\tName\tIP\tEditLogPort\tHttpPort\tQueryPort\tRpcPort\tRole\tClusterId\tJoin\tAlive\tReplayedJournalId\tLastHeartbeat\tIsHelper\tErrMsg\tStartTime\tVersion\n3\tstarrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795625712791\tstarrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local\t9010\t8030\t9030\t9020\tLEADER\t397088694\ttrue\ttrue\t182\t2026-11-25 16:59:11\ttrue\t\t2026-11-25 16:57:25\t3.5.21-85fccf8\n1\tstarrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795625689145\tstarrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local\t9010\t8030\t9030\t9020\tFOLLOWER\t397088694\ttrue\ttrue\t181\t2026-11-25 16:59:11\ttrue\t\t2026-11-25 16:58:22\t3.5.21-85fccf8\n2\tstarrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795625712670\tstarrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local\t9010\t8030\t9030\t9020\tFOLLOWER\t397088694\ttrue\ttrue\t181\t2026-11-25 16:59:11\ttrue\t\t2026-11-25 16:55:18\t3.5.21-85fccf8\n",
+  "stderr": ""
+}

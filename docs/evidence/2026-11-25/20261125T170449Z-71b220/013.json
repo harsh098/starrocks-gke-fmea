@@ -1,0 +1,11 @@
+{
+  "command": [
+    "kubectl",
+    "uncordon",
+    "worker-a1e55050a9a0"
+  ],
+  "time": "2026-11-25T17:05:37Z",
+  "returncode": 0,
+  "stdout": "node/worker-a1e55050a9a0 uncordoned\n",
+  "stderr": ""
+}

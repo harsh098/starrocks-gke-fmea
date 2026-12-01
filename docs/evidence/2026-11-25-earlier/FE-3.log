@@ -1,0 +1,107 @@
+FE-3 baseline 2026-11-25T15:43:04Z, isolated pod starrocks-fmea-fe-2
+PASS: three workers in three zones
+PASS: three ready FEs and three ready BEs, spread across workers
+PASS: three alive FE members and three alive BE members
+Table	Create Table
+events	CREATE TABLE `events` (\n  `event_id` bigint(20) NOT NULL COMMENT "",\n  `event_time` datetime NOT NULL COMMENT "",\n  `payload` varchar(128) NULL COMMENT ""\n) ENGINE=OLAP \nDUPLICATE KEY(`event_id`, `event_time`)\nDISTRIBUTED BY HASH(`event_id`) BUCKETS 4 \nPROPERTIES (\n"compression" = "LZ4",\n"fast_schema_evolution" = "true",\n"replicated_storage" = "true",\n"replication_num" = "3"\n);
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	3	-1	3	3	0	2	false	false	NORMAL	OK
+10310	10312	10003	3	-1	3	3	0	2	false	false	NORMAL	OK
+10310	10313	10002	3	-1	3	3	0	2	false	false	NORMAL	OK
+10314	10315	10001	3	-1	3	3	0	2	false	false	NORMAL	OK
+10314	10316	10003	3	-1	3	3	0	2	false	false	NORMAL	OK
+10314	10317	10002	3	-1	3	3	0	2	false	false	NORMAL	OK
+10318	10319	10001	3	-1	3	3	0	2	false	false	NORMAL	OK
+10318	10320	10003	3	-1	3	3	0	2	false	false	NORMAL	OK
+10318	10321	10002	3	-1	3	3	0	2	false	false	NORMAL	OK
+10322	10323	10001	3	-1	3	3	0	2	false	false	NORMAL	OK
+10322	10324	10003	3	-1	3	3	0	2	false	false	NORMAL	OK
+10322	10325	10002	3	-1	3	3	0	2	false	false	NORMAL	OK
+PASS: all four tablets have three healthy replicas on distinct BEs
+PASS: baseline rows can be read from the three-replica test table
+Resetting cross-zone connections in starrocks-fmea-be-0
+Resetting cross-zone connections in starrocks-fmea-be-1
+Resetting cross-zone connections in starrocks-fmea-be-2
+Resetting cross-zone connections in starrocks-fmea-fe-0
+Resetting cross-zone connections in starrocks-fmea-fe-1
+Resetting cross-zone connections in starrocks-fmea-fe-2
+PASS: DNS resolution works from all three zones.
+PASS: new BE connections work within the majority and time out across the partition; majority FEs can connect.
+Now check FE quorum, BE health, and writes from each side. Run partition.py stop to recover.
+PASS: DNS resolution works from all three zones.
+PASS: new BE connections work within the majority and time out across the partition; majority FEs can connect.
+Now check FE quorum, BE health, and writes from each side. Run partition.py stop to recover.
+--------------
+CREATE DATABASE fmea_majority_1795621580
+--------------
+
+Majority DDL exit: 0
+ERROR 2003 (HY000): Can't connect to MySQL server on '127.0.0.1:9030' (111)
+command terminated with exit code 1
+Minority DDL exit: 1
+--------------
+INSERT INTO fmea.events VALUES (1795621580223852564, NOW(), 'partition')
+--------------
+
+Majority INSERT exit: 0
+networkpolicy.networking.k8s.io "fmea-partition-default" deleted from starrocks namespace
+networkpolicy.networking.k8s.io "fmea-partition-isolated" deleted from starrocks namespace
+networkpolicy.networking.k8s.io "fmea-partition-majority" deleted from starrocks namespace
+
+Partition policies and temporary labels removed. Check database membership and replica recovery.
+PASS: three workers in three zones
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert all(any(c["type"] == "Ready" and c["status"] == "True" for c in p["status"].get("conditions", [])) for p in group), f"{component} pods are not all Ready"
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: fe pods are not all Ready
+PASS: three workers in three zones
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert all(any(c["type"] == "Ready" and c["status"] == "True" for c in p["status"].get("conditions", [])) for p in group), f"{component} pods are not all Ready"
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: fe pods are not all Ready
+PASS: three workers in three zones
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert all(any(c["type"] == "Ready" and c["status"] == "True" for c in p["status"].get("conditions", [])) for p in group), f"{component} pods are not all Ready"
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: fe pods are not all Ready
+PASS: three workers in three zones
+PASS: three ready FEs and three ready BEs, spread across workers
+PASS: three alive FE members and three alive BE members
+Table	Create Table
+events	CREATE TABLE `events` (\n  `event_id` bigint(20) NOT NULL COMMENT "",\n  `event_time` datetime NOT NULL COMMENT "",\n  `payload` varchar(128) NULL COMMENT ""\n) ENGINE=OLAP \nDUPLICATE KEY(`event_id`, `event_time`)\nDISTRIBUTED BY HASH(`event_id`) BUCKETS 4 \nPROPERTIES (\n"compression" = "LZ4",\n"fast_schema_evolution" = "true",\n"replicated_storage" = "true",\n"replication_num" = "3"\n);
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10310	10312	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10310	10313	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+10314	10315	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10314	10316	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10314	10317	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+10318	10319	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10318	10320	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10318	10321	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+10322	10323	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10322	10324	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10322	10325	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+PASS: all four tablets have three healthy replicas on distinct BEs
+PASS: baseline rows can be read from the three-replica test table
+Database
+fmea_majority_1795621580
+event_id	event_time	payload
+1795621580223852564	2026-11-25 15:46:26	partition
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10310	10312	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10310	10313	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+10314	10315	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10314	10316	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10314	10317	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+10318	10319	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10318	10320	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10318	10321	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+10322	10323	10001	4	-1	4	4	0	2	false	false	NORMAL	OK
+10322	10324	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10322	10325	10002	4	-1	4	4	0	3	false	false	NORMAL	OK
+Recovery observed 2026-11-25T15:47:09Z

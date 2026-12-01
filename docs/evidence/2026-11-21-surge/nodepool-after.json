@@ -1,0 +1,13 @@
+{
+  "version": "1.36.5-gke.1259000",
+  "upgradeSettings": {
+    "maxSurge": 1,
+    "strategy": "SURGE"
+  },
+  "locations": [
+    "us-west4-a",
+    "us-west4-b",
+    "us-west4-c"
+  ],
+  "status": "RUNNING"
+}

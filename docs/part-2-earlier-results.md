@@ -1,6 +1,6 @@
 # Earlier Part 2 experiment records
 
-These are the earlier 25 November trials and the 21 November GKE surge upgrade. The [article run records](part-2-results.md) contain the later trials used in the published walkthrough. Logs use UTC. Worker identities and IP addresses are redacted. Credentials and raw startup logs stay in private local storage.
+These are the earlier 25 November trials and the 21 November GKE surge upgrade. The [article run records](part-2-results.md) contain the later trials used in the published walkthrough. Logs use UTC. The [earlier trial logs](evidence/2026-11-25-earlier/) contain the redacted runner output.
 
 ## FE-1
 
@@ -770,7 +770,7 @@ Original credential and baseline restored
 
 Run continuous SQL probes through the FE Service and through a surviving FE. Request an actual GKE version upgrade with one surge worker and zero unavailable workers. Compare node, pod, and volume identities, replay the client acknowledgments against recovered rows, and verify every replica. Two direct requests failed during leader handoff and neither ID appeared afterward.
 
-[Surge commands](../experiments/surge-upgrade.md) and [recorded client results](validation.md#gke-surge-replay).
+[Surge commands](../experiments/surge-upgrade.md) · [Recorded client results](validation.md#gke-surge-replay) · [Captured evidence](evidence/2026-11-21-surge/).
 
 ```json
 {

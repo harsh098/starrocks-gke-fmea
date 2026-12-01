@@ -1,0 +1,124 @@
+FE-1 baseline 2026-11-25T15:38:32Z
+PASS: three workers in three zones
+PASS: three ready FEs and three ready BEs, spread across workers
+PASS: three alive FE members and three alive BE members
+Table	Create Table
+events	CREATE TABLE `events` (\n  `event_id` bigint(20) NOT NULL COMMENT "",\n  `event_time` datetime NOT NULL COMMENT "",\n  `payload` varchar(128) NULL COMMENT ""\n) ENGINE=OLAP \nDUPLICATE KEY(`event_id`, `event_time`)\nDISTRIBUTED BY HASH(`event_id`) BUCKETS 4 \nPROPERTIES (\n"compression" = "LZ4",\n"fast_schema_evolution" = "true",\n"replicated_storage" = "true",\n"replication_num" = "3"\n);
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10312	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10313	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10315	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10316	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10317	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10319	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10320	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10321	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10323	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10324	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10325	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+PASS: all four tablets have three healthy replicas on distinct BEs
+PASS: baseline rows can be read from the three-replica test table
+Id	Name	IP	EditLogPort	HttpPort	QueryPort	RpcPort	Role	ClusterId	Join	Alive	ReplayedJournalId	LastHeartbeat	IsHelper	ErrMsg	StartTime	Version
+1	starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617937727	starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	LEADER	1116536338	true	true	2447	2026-11-25 15:38:44	true		2026-11-25 14:45:46	3.5.21-85fccf8
+2	starrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617959917	starrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	FOLLOWER	1116536338	true	true	2445	2026-11-25 15:38:44	true		2026-11-25 14:46:06	3.5.21-85fccf8
+3	starrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617960063	starrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	FOLLOWER	1116536338	true	true	2445	2026-11-25 15:38:44	true		2026-11-25 14:46:06	3.5.21-85fccf8
+BackendId	IP	HeartbeatPort	BePort	HttpPort	BrpcPort	LastStartTime	LastHeartbeat	Alive	SystemDecommissioned	ClusterDecommissioned	TabletNum	DataUsedCapacity	AvailCapacity	TotalCapacity	UsedPct	MaxDiskUsedPct	ErrMsg	Version	Status	DataTotalCapacity	DataUsedPct	CpuCores	MemLimit	NumRunningQueries	MemUsedPct	CpuUsedPct	DataCacheMetrics	Location	StatusCode
+10002	starrocks-fmea-be-0.starrocks-fmea-be-search.starrocks.svc.cluster.local	9050	9060	8040	8060	2026-11-25 14:46:39	2026-11-25 15:38:44	true	false	false	94	75.215 KB	24.057 GB	24.440 GB	1.57 %	1.57 %		3.5.21-85fccf8	{"lastSuccessReportTabletsTime":"2026-11-25 15:38:42"}	24.057 GB	0.00 %	4	12.960GB	0	1.44 %	0.1 %	Status: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B		OK
+10001	starrocks-fmea-be-1.starrocks-fmea-be-search.starrocks.svc.cluster.local	9050	9060	8040	8060	2026-11-25 14:46:39	2026-11-25 15:38:44	true	false	false	94	74.056 KB	24.057 GB	24.440 GB	1.57 %	1.57 %		3.5.21-85fccf8	{"lastSuccessReportTabletsTime":"2026-11-25 15:38:42"}	24.057 GB	0.00 %	4	12.960GB	0	1.45 %	0.2 %	Status: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B		OK
+10003	starrocks-fmea-be-2.starrocks-fmea-be-search.starrocks.svc.cluster.local	9050	9060	8040	8060	2026-11-25 14:46:39	2026-11-25 15:38:44	true	false	false	94	75.203 KB	24.057 GB	24.440 GB	1.57 %	1.57 %		3.5.21-85fccf8	{"lastSuccessReportTabletsTime":"2026-11-25 15:38:42"}	24.057 GB	0.00 %	4	12.960GB	0	1.44 %	0.0 %	Status: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B		OK
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10312	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10313	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10315	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10316	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10317	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10319	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10320	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10321	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10323	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10324	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10325	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+node/worker-f40aabc71ef4 cordoned
+Warning: Immediate deletion does not wait for confirmation that the running resource has been terminated. The resource may continue to run on the cluster indefinitely.
+pod "starrocks-fmea-fe-1" force deleted from starrocks namespace
+Fault requested 2026-11-25T15:38:49Z
+Id	Name	IP	EditLogPort	HttpPort	QueryPort	RpcPort	Role	ClusterId	Join	Alive	ReplayedJournalId	LastHeartbeat	IsHelper	ErrMsg	StartTime	Version
+1	starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617937727	starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	LEADER	1116536338	true	true	2479	2026-11-25 15:39:14	true		2026-11-25 14:45:46	3.5.21-85fccf8
+2	starrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617959917	starrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	FOLLOWER	1116536338	true	true	2478	2026-11-25 15:39:14	true		2026-11-25 14:46:06	3.5.21-85fccf8
+3	starrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617960063	starrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	FOLLOWER	1116536338	false	false	2463	2026-11-25 15:38:49	true	Connect timed out	NULL	3.5.21-85fccf8
+Target confirmed down: true at 2026-11-25T15:39:17Z
+NAME                  PHASE     NODE
+starrocks-fmea-fe-1   Pending   <none>
+Probe: CREATE DATABASE fmea_fe_1_1795621129;
+--------------
+CREATE DATABASE fmea_fe_1_1795621129
+--------------
+
+Probe exit: 0
+node/worker-f40aabc71ef4 uncordoned
+PASS: three workers in three zones
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert all(any(c["type"] == "Ready" and c["status"] == "True" for c in p["status"].get("conditions", [])) for p in group), f"{component} pods are not all Ready"
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: fe pods are not all Ready
+PASS: three workers in three zones
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert all(any(c["type"] == "Ready" and c["status"] == "True" for c in p["status"].get("conditions", [])) for p in group), f"{component} pods are not all Ready"
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: fe pods are not all Ready
+PASS: three workers in three zones
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert all(any(c["type"] == "Ready" and c["status"] == "True" for c in p["status"].get("conditions", [])) for p in group), f"{component} pods are not all Ready"
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: fe pods are not all Ready
+PASS: three workers in three zones
+PASS: three ready FEs and three ready BEs, spread across workers
+PASS: three alive FE members and three alive BE members
+Table	Create Table
+events	CREATE TABLE `events` (\n  `event_id` bigint(20) NOT NULL COMMENT "",\n  `event_time` datetime NOT NULL COMMENT "",\n  `payload` varchar(128) NULL COMMENT ""\n) ENGINE=OLAP \nDUPLICATE KEY(`event_id`, `event_time`)\nDISTRIBUTED BY HASH(`event_id`) BUCKETS 4 \nPROPERTIES (\n"compression" = "LZ4",\n"fast_schema_evolution" = "true",\n"replicated_storage" = "true",\n"replication_num" = "3"\n);
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10312	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10313	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10315	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10316	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10317	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10319	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10320	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10321	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10323	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10324	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10325	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+PASS: all four tablets have three healthy replicas on distinct BEs
+PASS: baseline rows can be read from the three-replica test table
+Pod UID changed: yes
+PVC claims unchanged: yes
+Id	Name	IP	EditLogPort	HttpPort	QueryPort	RpcPort	Role	ClusterId	Join	Alive	ReplayedJournalId	LastHeartbeat	IsHelper	ErrMsg	StartTime	Version
+1	starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617937727	starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	LEADER	1116536338	true	true	2506	2026-11-25 15:39:59	true		2026-11-25 14:45:46	3.5.21-85fccf8
+2	starrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617959917	starrocks-fmea-fe-2.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	FOLLOWER	1116536338	true	true	2505	2026-11-25 15:39:59	true		2026-11-25 14:46:06	3.5.21-85fccf8
+3	starrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local_9010_1795617960063	starrocks-fmea-fe-1.starrocks-fmea-fe-search.starrocks.svc.cluster.local	9010	8030	9030	9020	FOLLOWER	1116536338	true	true	2505	2026-11-25 15:39:59	true		2026-11-25 15:39:36	3.5.21-85fccf8
+BackendId	IP	HeartbeatPort	BePort	HttpPort	BrpcPort	LastStartTime	LastHeartbeat	Alive	SystemDecommissioned	ClusterDecommissioned	TabletNum	DataUsedCapacity	AvailCapacity	TotalCapacity	UsedPct	MaxDiskUsedPct	ErrMsg	Version	Status	DataTotalCapacity	DataUsedPct	CpuCores	MemLimit	NumRunningQueries	MemUsedPct	CpuUsedPct	DataCacheMetrics	Location	StatusCode
+10002	starrocks-fmea-be-0.starrocks-fmea-be-search.starrocks.svc.cluster.local	9050	9060	8040	8060	2026-11-25 14:46:39	2026-11-25 15:39:59	true	false	false	94	86.307 KB	24.057 GB	24.440 GB	1.57 %	1.57 %		3.5.21-85fccf8	{"lastSuccessReportTabletsTime":"2026-11-25 15:39:42"}	24.057 GB	0.00 %	4	12.960GB	0	1.45 %	0.1 %	Status: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B		OK
+10001	starrocks-fmea-be-1.starrocks-fmea-be-search.starrocks.svc.cluster.local	9050	9060	8040	8060	2026-11-25 14:46:39	2026-11-25 15:39:59	true	false	false	94	85.631 KB	24.057 GB	24.440 GB	1.57 %	1.57 %		3.5.21-85fccf8	{"lastSuccessReportTabletsTime":"2026-11-25 15:39:42"}	24.057 GB	0.00 %	4	12.960GB	0	1.45 %	0.2 %	Status: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B		OK
+10003	starrocks-fmea-be-2.starrocks-fmea-be-search.starrocks.svc.cluster.local	9050	9060	8040	8060	2026-11-25 14:46:39	2026-11-25 15:39:59	true	false	false	94	86.307 KB	24.057 GB	24.440 GB	1.57 %	1.57 %		3.5.21-85fccf8	{"lastSuccessReportTabletsTime":"2026-11-25 15:39:42"}	24.057 GB	0.00 %	4	12.960GB	0	1.45 %	0.0 %	Status: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B		OK
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10310	10311	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10312	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10310	10313	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10315	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10316	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10314	10317	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10319	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10320	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10318	10321	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10323	10001	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10324	10003	2	-1	2	2	0	2	false	false	NORMAL	OK
+10322	10325	10002	2	-1	2	2	0	2	false	false	NORMAL	OK
+Database
+fmea_fe_1_1795621129
+Recovery observed 2026-11-25T15:40:01Z

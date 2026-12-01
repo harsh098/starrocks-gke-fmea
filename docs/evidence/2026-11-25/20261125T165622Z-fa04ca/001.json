@@ -1,0 +1,11 @@
+{
+  "command": [
+    "bash",
+    "-c",
+    "source scripts/common.sh; lab_context"
+  ],
+  "time": "2026-11-25T16:56:22Z",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

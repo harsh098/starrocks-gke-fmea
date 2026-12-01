@@ -1,0 +1,203 @@
+{"iteration": "0001", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 1, "started": "2026-11-21T17:24:25.212203+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0001", "probe": "read", "started": "2026-11-21T17:24:27.246738+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0002", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 2, "started": "2026-11-21T17:24:47.519442+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0002", "probe": "read", "started": "2026-11-21T17:24:49.399176+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0003", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 3, "started": "2026-11-21T17:25:09.695669+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0003", "probe": "read", "started": "2026-11-21T17:25:11.572122+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0003", "probe": "ddl", "started": "2026-11-21T17:25:13.390081+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0004", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 4, "started": "2026-11-21T17:25:33.560725+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0004", "probe": "read", "started": "2026-11-21T17:25:35.403915+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0005", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 5, "started": "2026-11-21T17:25:55.595706+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0005", "probe": "read", "started": "2026-11-21T17:25:57.488316+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0006", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 6, "started": "2026-11-21T17:26:17.622550+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0006", "probe": "read", "started": "2026-11-21T17:26:19.526348+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0006", "probe": "ddl", "started": "2026-11-21T17:26:21.537309+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0007", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 7, "started": "2026-11-21T17:26:41.759793+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0007", "probe": "read", "started": "2026-11-21T17:26:43.644715+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0008", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 8, "started": "2026-11-21T17:27:03.820015+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0008", "probe": "read", "started": "2026-11-21T17:27:05.658604+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0009", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 9, "started": "2026-11-21T17:27:25.823413+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0009", "probe": "read", "started": "2026-11-21T17:27:27.725016+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0009", "probe": "ddl", "started": "2026-11-21T17:27:29.553776+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0010", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 10, "started": "2026-11-21T17:27:49.710937+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0010", "probe": "read", "started": "2026-11-21T17:27:51.643505+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0011", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 11, "started": "2026-11-21T17:28:11.759524+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0011", "probe": "read", "started": "2026-11-21T17:28:13.626477+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0012", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 12, "started": "2026-11-21T17:28:33.827416+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0012", "probe": "read", "started": "2026-11-21T17:28:35.697246+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0012", "probe": "ddl", "started": "2026-11-21T17:28:37.557221+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0013", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 13, "started": "2026-11-21T17:28:57.764250+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0013", "probe": "read", "started": "2026-11-21T17:28:59.623780+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0014", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 14, "started": "2026-11-21T17:29:19.783981+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0014", "probe": "read", "started": "2026-11-21T17:29:21.650234+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0015", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 15, "started": "2026-11-21T17:29:41.842740+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0015", "probe": "read", "started": "2026-11-21T17:29:43.718951+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0015", "probe": "ddl", "started": "2026-11-21T17:29:45.576769+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0016", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 16, "started": "2026-11-21T17:30:05.730289+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0016", "probe": "read", "started": "2026-11-21T17:30:07.601327+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0017", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 17, "started": "2026-11-21T17:30:27.707992+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0017", "probe": "read", "started": "2026-11-21T17:30:29.543740+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0018", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 18, "started": "2026-11-21T17:30:49.728761+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0018", "probe": "read", "started": "2026-11-21T17:30:51.630545+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0018", "probe": "ddl", "started": "2026-11-21T17:30:53.515355+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0019", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 19, "started": "2026-11-21T17:31:13.721796+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0019", "probe": "read", "started": "2026-11-21T17:31:15.607324+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0020", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 20, "started": "2026-11-21T17:31:35.851354+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0020", "probe": "read", "started": "2026-11-21T17:31:37.710916+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0021", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 21, "started": "2026-11-21T17:31:57.907138+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0021", "probe": "read", "started": "2026-11-21T17:31:59.787958+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0021", "probe": "ddl", "started": "2026-11-21T17:32:01.612447+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0022", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 22, "started": "2026-11-21T17:32:21.786868+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0022", "probe": "read", "started": "2026-11-21T17:32:23.696639+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0023", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 23, "started": "2026-11-21T17:32:43.877419+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0023", "probe": "read", "started": "2026-11-21T17:32:45.734025+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0024", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 24, "started": "2026-11-21T17:33:05.860626+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0024", "probe": "read", "started": "2026-11-21T17:33:07.735126+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0024", "probe": "ddl", "started": "2026-11-21T17:33:09.547160+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0025", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 25, "started": "2026-11-21T17:33:29.811707+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0025", "probe": "read", "started": "2026-11-21T17:33:31.668664+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0026", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 26, "started": "2026-11-21T17:33:51.822876+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0026", "probe": "read", "started": "2026-11-21T17:33:53.702945+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0027", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 27, "started": "2026-11-21T17:34:13.790470+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0027", "probe": "read", "started": "2026-11-21T17:34:15.654841+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0027", "probe": "ddl", "started": "2026-11-21T17:34:17.479881+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0028", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 28, "started": "2026-11-21T17:34:37.716230+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0028", "probe": "read", "started": "2026-11-21T17:34:39.575204+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0029", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 29, "started": "2026-11-21T17:34:59.722511+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0029", "probe": "read", "started": "2026-11-21T17:35:01.573629+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0030", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 30, "started": "2026-11-21T17:35:21.750057+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0030", "probe": "read", "started": "2026-11-21T17:35:23.610287+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0030", "probe": "ddl", "started": "2026-11-21T17:35:25.464949+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0031", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 31, "started": "2026-11-21T17:35:45.730444+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0031", "probe": "read", "started": "2026-11-21T17:35:47.595627+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0032", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 32, "started": "2026-11-21T17:36:07.789806+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0032", "probe": "read", "started": "2026-11-21T17:36:09.660176+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0033", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 33, "started": "2026-11-21T17:36:29.776381+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0033", "probe": "read", "started": "2026-11-21T17:36:31.648211+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0033", "probe": "ddl", "started": "2026-11-21T17:36:33.519172+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0034", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 34, "started": "2026-11-21T17:36:53.671183+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0034", "probe": "read", "started": "2026-11-21T17:36:55.526491+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0035", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 35, "started": "2026-11-21T17:37:15.673928+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0035", "probe": "read", "started": "2026-11-21T17:37:17.513717+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0036", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 36, "started": "2026-11-21T17:37:37.734252+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0036", "probe": "read", "started": "2026-11-21T17:37:39.627623+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0036", "probe": "ddl", "started": "2026-11-21T17:37:41.448205+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0037", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 37, "started": "2026-11-21T17:38:01.620584+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0037", "probe": "read", "started": "2026-11-21T17:38:03.599670+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0038", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 38, "started": "2026-11-21T17:38:25.184420+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0038", "probe": "read", "started": "2026-11-21T17:38:27.074012+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0039", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 39, "started": "2026-11-21T17:38:47.242045+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0039", "probe": "read", "started": "2026-11-21T17:38:49.111161+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0039", "probe": "ddl", "started": "2026-11-21T17:38:50.923038+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0040", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 40, "started": "2026-11-21T17:39:11.096318+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0040", "probe": "read", "started": "2026-11-21T17:39:12.950931+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0041", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 41, "started": "2026-11-21T17:39:33.844400+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0041", "probe": "read", "started": "2026-11-21T17:39:35.719546+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0042", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 42, "started": "2026-11-21T17:39:56.147029+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0042", "probe": "read", "started": "2026-11-21T17:39:58.048586+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0042", "probe": "ddl", "started": "2026-11-21T17:39:59.857031+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0043", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 43, "started": "2026-11-21T17:40:20.257915+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0043", "probe": "read", "started": "2026-11-21T17:40:22.100595+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0044", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 44, "started": "2026-11-21T17:40:42.497320+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0044", "probe": "read", "started": "2026-11-21T17:40:44.378757+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0045", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 45, "started": "2026-11-21T17:41:04.708965+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0045", "probe": "read", "started": "2026-11-21T17:41:06.590399+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0045", "probe": "ddl", "started": "2026-11-21T17:41:08.433909+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0046", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 46, "started": "2026-11-21T17:41:28.782798+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0046", "probe": "read", "started": "2026-11-21T17:41:30.627184+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0047", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 47, "started": "2026-11-21T17:41:50.973508+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0047", "probe": "read", "started": "2026-11-21T17:41:52.827928+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0048", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 48, "started": "2026-11-21T17:42:13.234053+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0048", "probe": "read", "started": "2026-11-21T17:42:15.135250+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0048", "probe": "ddl", "started": "2026-11-21T17:42:16.966440+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0049", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 49, "started": "2026-11-21T17:42:37.365506+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0049", "probe": "read", "started": "2026-11-21T17:42:39.224145+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0050", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 50, "started": "2026-11-21T17:42:59.630692+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0050", "probe": "read", "started": "2026-11-21T17:43:01.477789+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0051", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 51, "started": "2026-11-21T17:43:21.878966+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0051", "probe": "read", "started": "2026-11-21T17:43:23.751350+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0051", "probe": "ddl", "started": "2026-11-21T17:43:25.587508+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0052", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 52, "started": "2026-11-21T17:43:45.994174+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0052", "probe": "read", "started": "2026-11-21T17:43:48.198422+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0053", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 53, "started": "2026-11-21T17:44:08.579175+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0053", "probe": "read", "started": "2026-11-21T17:44:10.457033+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0054", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 54, "started": "2026-11-21T17:44:30.792122+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0054", "probe": "read", "started": "2026-11-21T17:44:32.682004+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0054", "probe": "ddl", "started": "2026-11-21T17:44:34.525077+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0055", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 55, "started": "2026-11-21T17:44:55.068097+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0055", "probe": "read", "started": "2026-11-21T17:44:56.949064+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0056", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 56, "started": "2026-11-21T17:45:17.719722+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0056", "probe": "read", "started": "2026-11-21T17:45:19.608025+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0057", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 57, "started": "2026-11-21T17:45:40.078384+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0057", "probe": "read", "started": "2026-11-21T17:45:41.969995+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0057", "probe": "ddl", "started": "2026-11-21T17:45:43.821736+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0058", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 58, "started": "2026-11-21T17:46:04.229709+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0058", "probe": "read", "started": "2026-11-21T17:46:06.081037+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0059", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 59, "started": "2026-11-21T17:46:26.469919+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0059", "probe": "read", "started": "2026-11-21T17:46:28.332702+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0060", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 60, "started": "2026-11-21T17:46:48.724677+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0060", "probe": "read", "started": "2026-11-21T17:46:50.589312+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0060", "probe": "ddl", "started": "2026-11-21T17:46:52.399801+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0061", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 61, "started": "2026-11-21T17:47:13.053016+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0061", "probe": "read", "started": "2026-11-21T17:47:14.901905+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0062", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 62, "started": "2026-11-21T17:47:35.307921+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0062", "probe": "read", "started": "2026-11-21T17:47:42.197586+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0063", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 63, "started": "2026-11-21T17:48:22.205096+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0063", "probe": "read", "started": "2026-11-21T17:48:24.078987+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0063", "probe": "ddl", "started": "2026-11-21T17:48:25.928648+00:00", "code": 1, "stdout": "", "stderr": "ERROR 1064 (HY000) at line 1: Getting analyzing error. Detail message: Table replication num should be less than of equal to the number of available BE nodes. You can change this default by setting the replication_num table properties. Current alive backend is [10002,10003]..\ncommand terminated with exit code 1\n"}
+{"iteration": "0064", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 64, "started": "2026-11-21T17:48:46.664674+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0064", "probe": "read", "started": "2026-11-21T17:48:48.534894+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0065", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 65, "started": "2026-11-21T17:49:09.168027+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0065", "probe": "read", "started": "2026-11-21T17:49:11.019064+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0066", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 66, "started": "2026-11-21T17:49:31.683466+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0066", "probe": "read", "started": "2026-11-21T17:49:33.577394+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0066", "probe": "ddl", "started": "2026-11-21T17:49:35.396180+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0067", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 67, "started": "2026-11-21T17:49:56.870877+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0067", "probe": "read", "started": "2026-11-21T17:49:58.716096+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0068", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 68, "started": "2026-11-21T17:50:19.422976+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0068", "probe": "read", "started": "2026-11-21T17:50:21.292449+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0069", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 69, "started": "2026-11-21T17:50:41.931712+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0069", "probe": "read", "started": "2026-11-21T17:50:43.819480+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0069", "probe": "ddl", "started": "2026-11-21T17:50:45.656585+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0070", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 70, "started": "2026-11-21T17:51:06.312135+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0070", "probe": "read", "started": "2026-11-21T17:51:08.157703+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0071", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 71, "started": "2026-11-21T17:51:28.860773+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0071", "probe": "read", "started": "2026-11-21T17:51:30.734594+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0072", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 72, "started": "2026-11-21T17:51:51.297647+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0072", "probe": "read", "started": "2026-11-21T17:51:53.211265+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0072", "probe": "ddl", "started": "2026-11-21T17:51:55.055510+00:00", "code": 1, "stdout": "", "stderr": "ERROR 1064 (HY000) at line 1: java.lang.RuntimeException: org.apache.thrift.transport.TTransportException: Socket is closed by peer.\ncommand terminated with exit code 1\n"}
+{"iteration": "0073", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 73, "started": "2026-11-21T17:52:16.852574+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0073", "probe": "read", "started": "2026-11-21T17:52:29.679213+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0074", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 74, "started": "2026-11-21T17:52:50.314481+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0074", "probe": "read", "started": "2026-11-21T17:52:52.160071+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0075", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 75, "started": "2026-11-21T17:53:12.862860+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0075", "probe": "read", "started": "2026-11-21T17:53:14.734005+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0075", "probe": "ddl", "started": "2026-11-21T17:53:16.610919+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0076", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 76, "started": "2026-11-21T17:53:37.501397+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0076", "probe": "read", "started": "2026-11-21T17:53:39.336122+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0077", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 77, "started": "2026-11-21T17:54:00.020055+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0077", "probe": "read", "started": "2026-11-21T17:54:01.904522+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0078", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 78, "started": "2026-11-21T17:54:22.673084+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0078", "probe": "read", "started": "2026-11-21T17:54:24.570713+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0078", "probe": "ddl", "started": "2026-11-21T17:54:26.399081+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0079", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 79, "started": "2026-11-21T17:54:47.052401+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0079", "probe": "read", "started": "2026-11-21T17:54:48.895153+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0080", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 80, "started": "2026-11-21T17:55:09.572353+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0080", "probe": "read", "started": "2026-11-21T17:55:16.462880+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0081", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 81, "started": "2026-11-21T17:56:00.292736+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0081", "probe": "read", "started": "2026-11-21T17:56:02.126526+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0081", "probe": "ddl", "started": "2026-11-21T17:56:03.946421+00:00", "code": 1, "stdout": "", "stderr": "ERROR 1064 (HY000) at line 1: Getting analyzing error. Detail message: Table replication num should be less than of equal to the number of available BE nodes. You can change this default by setting the replication_num table properties. Current alive backend is [10001,10002]..\ncommand terminated with exit code 1\n"}
+{"iteration": "0082", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 82, "started": "2026-11-21T17:56:24.196129+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0082", "probe": "read", "started": "2026-11-21T17:56:26.079613+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0083", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 83, "started": "2026-11-21T17:56:46.676776+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0083", "probe": "read", "started": "2026-11-21T17:56:48.568281+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0084", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 84, "started": "2026-11-21T17:57:09.253677+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0084", "probe": "read", "started": "2026-11-21T17:57:11.122314+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0084", "probe": "ddl", "started": "2026-11-21T17:57:12.946132+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0085", "probe": "insert", "client_pod": "starrocks-fmea-fe-1", "id": 85, "started": "2026-11-21T17:57:33.376516+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0085", "probe": "read", "started": "2026-11-21T17:57:35.210759+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0086", "probe": "insert", "client_pod": "starrocks-fmea-fe-2", "id": 86, "started": "2026-11-21T17:57:55.610965+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0086", "probe": "read", "started": "2026-11-21T17:57:57.464029+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0087", "probe": "insert", "client_pod": "starrocks-fmea-fe-0", "id": 87, "started": "2026-11-21T17:58:17.964712+00:00", "code": 0, "stdout": "", "stderr": ""}
+{"iteration": "0087", "probe": "read", "started": "2026-11-21T17:58:19.818859+00:00", "code": 0, "stdout": "row_count\n1\n", "stderr": ""}
+{"iteration": "0087", "probe": "ddl", "started": "2026-11-21T17:58:21.638218+00:00", "code": 0, "stdout": "", "stderr": ""}

@@ -1,0 +1,20 @@
+PASS: three workers in three zones
+PASS: three ready FEs and three ready BEs, spread across workers
+PASS: three alive FE members and three alive BE members
+Table	Create Table
+events	CREATE TABLE `events` (\n  `event_id` bigint(20) NOT NULL COMMENT "",\n  `event_time` datetime NOT NULL COMMENT "",\n  `payload` varchar(128) NULL COMMENT ""\n) ENGINE=OLAP \nDUPLICATE KEY(`event_id`, `event_time`)\nDISTRIBUTED BY HASH(`event_id`) BUCKETS 4 \nPROPERTIES (\n"compression" = "LZ4",\n"fast_schema_evolution" = "true",\n"replicated_storage" = "true",\n"replication_num" = "3"\n);
+TabletId	ReplicaId	BackendId	Version	LastFailedVersion	LastSuccessVersion	CommittedVersion	SchemaHash	VersionNum	IsBad	IsSetBadForce	State	Status
+10386	10387	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10386	10388	10002	4	-1	4	4	0	-1	false	false	NORMAL	OK
+10386	10389	10001	4	-1	4	4	0	4	false	false	NORMAL	OK
+10390	10391	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10390	10392	10002	4	-1	4	4	0	-1	false	false	NORMAL	OK
+10390	10393	10001	4	-1	4	4	0	4	false	false	NORMAL	OK
+10394	10395	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10394	10396	10002	4	-1	4	4	0	-1	false	false	NORMAL	OK
+10394	10397	10001	4	-1	4	4	0	4	false	false	NORMAL	OK
+10398	10399	10003	4	-1	4	4	0	4	false	false	NORMAL	OK
+10398	10400	10002	4	-1	4	4	0	-1	false	false	NORMAL	OK
+10398	10401	10001	4	-1	4	4	0	4	false	false	NORMAL	OK
+PASS: all four tablets have three healthy replicas on distinct BEs
+PASS: baseline rows can be read from the three-replica test table

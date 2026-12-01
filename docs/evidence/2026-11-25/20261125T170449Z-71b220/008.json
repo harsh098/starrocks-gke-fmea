@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "SHOW BACKENDS;"
+  ],
+  "time": "2026-11-25T17:05:16Z",
+  "returncode": 0,
+  "stdout": "BackendId\tIP\tHeartbeatPort\tBePort\tHttpPort\tBrpcPort\tLastStartTime\tLastHeartbeat\tAlive\tSystemDecommissioned\tClusterDecommissioned\tTabletNum\tDataUsedCapacity\tAvailCapacity\tTotalCapacity\tUsedPct\tMaxDiskUsedPct\tErrMsg\tVersion\tStatus\tDataTotalCapacity\tDataUsedPct\tCpuCores\tMemLimit\tNumRunningQueries\tMemUsedPct\tCpuUsedPct\tDataCacheMetrics\tLocation\tStatusCode\n10001\tstarrocks-fmea-be-0.starrocks-fmea-be-search.starrocks.svc.cluster.local\t9050\t9060\t8040\t8060\t2026-11-25 16:55:45\t2026-11-25 17:05:04\ttrue\tfalse\tfalse\t94\t62.069 KB\t24.058 GB\t24.440 GB\t1.56 %\t1.56 %\t\t3.5.21-85fccf8\t{\"lastSuccessReportTabletsTime\":\"2026-11-25 17:04:55\"}\t24.058 GB\t0.00 %\t4\t12.960GB\t0\t1.44 %\t0.0 %\tStatus: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B\t\tOK\n10003\tstarrocks-fmea-be-1.starrocks-fmea-be-search.starrocks.svc.cluster.local\t9050\t9060\t8040\t8060\t2026-11-25 16:55:45\t2026-11-25 17:05:09\ttrue\tfalse\tfalse\t94\t40.544 KB\t24.058 GB\t24.440 GB\t1.56 %\t1.56 %\t\t3.5.21-85fccf8\t{\"lastSuccessReportTabletsTime\":\"2026-11-25 17:04:54\"}\t24.058 GB\t0.00 %\t4\t12.960GB\t0\t1.42 %\t0.2 %\tStatus: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B\t\tOK\n10002\tstarrocks-fmea-be-2.starrocks-fmea-be-search.starrocks.svc.cluster.local\t9050\t9060\t8040\t8060\t2026-11-25 16:55:45\t2026-11-25 17:05:09\ttrue\tfalse\tfalse\t94\t61.731 KB\t24.058 GB\t24.440 GB\t1.56 %\t1.56 %\t\t3.5.21-85fccf8\t{\"lastSuccessReportTabletsTime\":\"2026-11-25 17:04:54\"}\t24.058 GB\t0.00 %\t4\t12.960GB\t0\t1.43 %\t0.0 %\tStatus: Normal, DiskUsage: 0B/10GB, MemUsage: 0B/0B\t\tOK\n",
+  "stderr": ""
+}

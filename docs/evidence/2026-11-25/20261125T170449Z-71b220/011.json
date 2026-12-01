@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "ADMIN SHOW REPLICA STATUS FROM fmea.events;"
+  ],
+  "time": "2026-11-25T17:05:33Z",
+  "returncode": 0,
+  "stdout": "TabletId\tReplicaId\tBackendId\tVersion\tLastFailedVersion\tLastSuccessVersion\tCommittedVersion\tSchemaHash\tVersionNum\tIsBad\tIsSetBadForce\tState\tStatus\n10310\t10311\t10002\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tOK\n10310\t10312\t10003\t3\t-1\t3\t3\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10310\t10313\t10001\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tDEAD\n10314\t10315\t10002\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tOK\n10314\t10316\t10003\t3\t-1\t3\t3\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10314\t10317\t10001\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tDEAD\n10318\t10319\t10002\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tOK\n10318\t10320\t10003\t3\t-1\t3\t3\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10318\t10321\t10001\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tDEAD\n10322\t10323\t10002\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tOK\n10322\t10324\t10003\t3\t-1\t3\t3\t0\t2\tfalse\tfalse\tNORMAL\tOK\n10322\t10325\t10001\t3\t-1\t3\t3\t0\t3\tfalse\tfalse\tNORMAL\tDEAD\n",
+  "stderr": ""
+}

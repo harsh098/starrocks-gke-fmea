@@ -1,0 +1,12 @@
+{
+  "command": [
+    "./scripts/sql.sh",
+    "--batch",
+    "-e",
+    "SHOW FRONTENDS;"
+  ],
+  "time": "2026-11-25T16:58:14Z",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "ERROR 1064 (HY000) at line 1: java.net.UnknownHostException: starrocks-fmea-fe-0.starrocks-fmea-fe-search.starrocks.svc.cluster.local\ncommand terminated with exit code 1\n"
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "./scripts/smoke-test.sh"
+  ],
+  "time": "2026-11-25T17:05:39Z",
+  "returncode": 1,
+  "stdout": "PASS: three workers in three zones\n",
+  "stderr": "FAIL: be pods are not all Ready\n"
+}
